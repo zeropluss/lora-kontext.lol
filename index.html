@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>LoRA Kontext - Revolutionary AI Image Generation & In-Context Learning Platform</title>
+    <meta name="description" content="Discover LoRA Kontext, the cutting-edge AI image generation platform using In-Context LoRA for Diffusion Transformers. Generate consistent characters, maintain artistic style, and create high-quality images with minimal training data.">
+    <meta name="keywords" content="LoRA Kontext, AI image generation, In-Context LoRA, Flux Kontext, character consistency, diffusion transformers, machine learning, AI art, image synthesis">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="LoRA Kontext">
+    <link rel="canonical" href="https://lora-kontext.lol/">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="LoRA Kontext - Revolutionary AI Image Generation Platform">
+    <meta property="og:description" content="Create consistent character images with advanced In-Context LoRA technology. Train faster, generate better results with minimal data.">
+    <meta property="og:image" content="https://lora-kontext.lol/assets/img/lora-kontext-og-image.jpg">
+    <meta property="og:url" content="https://lora-kontext.lol/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LoRA Kontext">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LoRA Kontext - AI Image Generation Platform">
+    <meta name="twitter:description" content="Revolutionary In-Context LoRA technology for consistent AI image generation">
+    <meta name="twitter:image" content="https://lora-kontext.lol/assets/img/lora-kontext-twitter-card.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    
+    <!-- Tracking Script -->
+    <script defer data-domain="lora-kontext.lol" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "LoRA Kontext",
+      "alternateName": "LoRA Kontext - AI Image Generation Platform",
+      "url": "https://lora-kontext.lol",
+      "description": "Revolutionary AI image generation platform using In-Context LoRA for Diffusion Transformers with character consistency and minimal training requirements.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://lora-kontext.lol/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LoRA Kontext",
+        "url": "https://lora-kontext.lol"
+      }
+    }
+    </script>
+    
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --secondary: #6b7280;
+            --background: #111827;
+            --surface: #1f2937;
+            --text: #f9fafb;
+            --accent: #00d4ff;
+            --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: var(--surface);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        
+        .hero {
+            padding: 120px 0 80px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--background) 0%, var(--surface) 100%);
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            color: var(--secondary);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .iframe-container {
+            margin: 3rem 0;
+            display: flex;
+            justify-content: center;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        .iframe-container iframe {
+            border: none;
+            border-radius: 15px;
+        }
+        
+        .features {
+            padding: 80px 0;
+            background: var(--surface);
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--text);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-card {
+            background: var(--background);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid #374151;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+        }
+        
+        .feature-card h3 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+        
+        .cta {
+            padding: 80px 0;
+            text-align: center;
+            background: var(--background);
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--gradient);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+        }
+        
+        footer {
+            background: var(--surface);
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid #374151;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links a {
+            color: var(--secondary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .iframe-container iframe {
+                width: 100%;
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">LoRA Kontext</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/tutorials">Tutorials</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>LoRA Kontext: Revolutionary AI Image Generation</h1>
+                <p>Experience the future of AI-powered image creation with In-Context LoRA technology. Generate consistent characters, maintain artistic style, and create stunning visuals with minimal training data.</p>
+                
+                <div class="iframe-container">
+                    <iframe
+                        src="https://ekenayy-owen777-kontext-style-loras.hf.space"
+                        frameborder="0"
+                        width="850"
+                        height="450">
+                    </iframe>
+                </div>
+                
+                <p style="margin-top: 1rem; color: var(--secondary);">
+                    <strong>Try LoRA Kontext Style Generator above ↑</strong> - Upload your image and transform it with 20+ professional styles
+                </p>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <h2>Why Choose LoRA Kontext?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>🚀 Lightning-Fast Training</h3>
+                        <p>Train high-quality LoRA models in just 5-15 minutes compared to traditional methods that take 2-6 hours. Our In-Context LoRA technology revolutionizes the training process with unprecedented efficiency.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>🎯 Character Consistency</h3>
+                        <p>Maintain perfect character identity across multiple images. Unlike standard LoRA models, Kontext LoRA understands relationships between images, ensuring superior consistency in your creative workflow.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>💾 Minimal Data Requirements</h3>
+                        <p>Generate professional results with just 1 reference image instead of requiring 20-100 training samples. This efficiency makes LoRA Kontext accessible to individual creators and studios alike.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>⚡ Superior Performance</h3>
+                        <p>Uses 50% less VRAM while producing smaller file sizes (100-500MB vs 2-5GB). Generate images in under 5 seconds with industry-leading performance optimization.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>🎨 20+ Style LoRAs</h3>
+                        <p>Access our collection of professionally trained style LoRAs including sketch, cartoon, realistic, and artistic styles. Transform any image with high-quality paired data generated by GPT-4o.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>🛠️ Developer-Friendly</h3>
+                        <p>Seamless ComfyUI integration with dedicated nodes and workflows. Comprehensive REST API for developers to integrate LoRA Kontext into their applications and creative pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <h2 style="margin-bottom: 2rem; font-size: 2.5rem;">Ready to Transform Your Creative Workflow?</h2>
+                <p style="margin-bottom: 2rem; font-size: 1.25rem; color: var(--secondary);">Join thousands of creators using LoRA Kontext for professional AI image generation</p>
+                <a href="#features" class="btn">Get Started with LoRA Kontext</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="/privacy-policy">Privacy Policy</a>
+                <a href="/terms-of-service">Terms of Service</a>
+                <a href="/disclaimer">Disclaimer</a>
+                <a href="/contact">Contact</a>
+                <a href="/sitemap.html">Sitemap</a>
+            </div>
+            <p style="color: var(--secondary); margin-top: 1rem;">
+                © 2024 LoRA Kontext. All rights reserved. | Powered by In-Context LoRA Technology
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
